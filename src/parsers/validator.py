@@ -61,8 +61,8 @@ class ShipmentRecord(BaseModel):
     state_province: Optional[str] = None
     postal_code: Optional[str] = None
     country: Optional[str] = "US"
-    longitude: Optional[str] = None
-    latitude: Optional[str] = None
+    longitude: Optional[float] = None
+    latitude: Optional[float] = None
     phone: Optional[str] = None
     website_url: Optional[str] = None
 
